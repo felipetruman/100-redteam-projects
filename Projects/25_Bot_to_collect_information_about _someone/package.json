@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "nodemon": "^2.0.22",
-    "puppeteer": "^20.7.1"
+    "nodemon": "^3.1.14",
+    "puppeteer": "^25.8.0"
   }
 }
